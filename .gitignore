@@ -8,4 +8,3 @@ build
 .env
 .env.development
 .env.production
-__tests__
