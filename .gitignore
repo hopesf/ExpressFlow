@@ -1,0 +1,11 @@
+node_modules
+pnpm-lock.yaml
+package-lock.json
+coverage
+jest.config.js
+build
+.vscode
+.env
+.env.development
+.env.production
+__tests__

@@ -1,0 +1,13 @@
+{
+  "services": {
+    "entegration-ui": {
+      "index": 0,
+      "instances": [
+        { "apiName": "entegration-ui", "protocol": "http", "host": "localhost", "port": "2001", "enabled": true, "url": "http://localhost:2001/" },
+        { "apiName": "entegration-ui", "protocol": "http", "host": "localhost", "port": "2002", "enabled": true, "url": "http://localhost:2002/" }
+      ],
+      "loadBalanceStrategy": "ROUND_ROBIN"
+    }
+  },
+  "auth": { "users": { "johndoe": { "username": "johndoe", "password": "password" } } }
+}
